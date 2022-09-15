@@ -1,0 +1,2 @@
+# Welcome to the FSRImageVideoUpscalerFrontend wiki!
+This App allows you to upscale your old photos and videos to make them look better. It uses AMD's FidelityFX Super Resolution Upscaling Algorithm that is also used in many games. This though means it'll not achieve as great results as dedicated image upscalers which can take way longer to upscale the image. One of those algorithms will potentially be implemented in a future version of this app. 

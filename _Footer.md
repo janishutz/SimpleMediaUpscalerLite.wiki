@@ -1,1 +1,1 @@
-Copyright 2022 contributors of FSRImageVideoUpscalerFrontent
+Copyright 2023 contributors of SimpleMediaUpscalerLite
